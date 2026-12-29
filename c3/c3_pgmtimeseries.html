@@ -1,0 +1,42 @@
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title> c3:row-data</title>
+    <link href="../vendor/c3.css" rel="stylesheet">
+    <script src="../vendor/c3.min.js"></script>
+    <script type="text/javascript" src="https://d3js.org/../vendor/d3.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/c3/0.7.20/c3.min.css">
+<!-- Load d3.js and c3.js -->
+
+
+<script src="https://d3js.org/d3.v5.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/c3/0.7.20/../vendor/c3.min.js"></script>
+    </head>
+    <body>
+        <div id="chart"></div>
+        <script type="text/javascript">
+            var chart = c3.generate({
+                bindto:"#chart",
+                data: {
+                       x:'x',
+                       columns: [
+                           ['x','2013-01-01','2013-02-01','2013-03-01','2013-04-01'],
+                           ['age',50,40,25,30,35,45],
+                           ['salary',5000,2000,1000,4000,1500,2500]
+                       ],
+                          type: 'bar',
+                },
+             axis:{
+                    x:{
+                        type:'timeseries',
+                        tick:{
+                            format:'%Y-%m-%d'
+                        },
+                        label:'Time'
+                    }               
+                }
+            });
+        </script>
+    </body>
+
+</html>
